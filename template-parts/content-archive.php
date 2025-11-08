@@ -28,8 +28,5 @@
 					    </div><!--//media-body-->
 				    </div><!--//media-->
 			    </div>
-<?php
-    the_excerpt();
-?>
 
 </div>

@@ -25,7 +25,7 @@
 
 	    <nav class="navbar navbar-expand-lg navbar-dark" >
 
-			<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navigation" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
 			<span class="navbar-toggler-icon"></span>
 			</button>
 
@@ -57,8 +57,11 @@
 					<li class="list-inline-item"><a href="#"><i class="fab fa-stack-overflow fa-fw"></i></a></li>
 					<li class="list-inline-item"><a href="#"><i class="fab fa-codepen fa-fw"></i></a></li>
 				</ul>
-
+            <?php
+                dynamic_sidebar('sidebar-1');
+            ?>
 			</div>
+
 		</nav>
     </header>
        <div class="main-wrapper">

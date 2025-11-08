@@ -596,7 +596,28 @@ div.comment:first-of-type {
 }
 
 /* Comments Pagination ---------------------------- */
-
+.pagination {
+  justify-content: center;
+  align-items: center;
+}
+.page-numbers {
+  display: inline-block;
+  color: var(--lightgray);
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1;
+  margin: 0 0.25rem;
+  padding: 0.5rem 0.75rem;
+  text-decoration: none;
+  background-color: var(--dark);
+}
+.page-numbers.current,
+.page-numbers:hover,
+.page-numbers:focus {
+  background-color: var(--primary);
+  color: #fff;
+  text-decoration: none;
+}
 .comments-pagination {
   display: flex;
   flex-wrap: wrap;

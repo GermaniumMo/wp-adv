@@ -11,13 +11,9 @@
                     }
                 }
             ?>
-            <!--<?php
-    the_posts_pagination([
-        'mid_size'  => 2,
-        'prev_text' => __('&laquo; Previous', 'textdomain'),
-        'next_text' => __('Next &raquo;', 'textdomain'),
-]);
-?> -->
+           <?php
+               the_posts_pagination();
+           ?>
 	    </article>
 
 

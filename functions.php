@@ -134,3 +134,30 @@ function wp_adv_nav_menu_item_title($title, $item, $args, $depth)
     return $title;
 }
 add_filter('nav_menu_item_title', 'wp_adv_nav_menu_item_title', 10, 4);
+
+function wp_adv_widget_areas()
+{
+    register_sidebar(
+        [
+            'name'          => 'Sidebar Area',
+            'id'            => 'sidebar-1',
+            'description'   => 'Sidebar Widget Area',
+            'before_widget' => '<div class="widget %2$s mb-4">',
+            'after_widget'  => '</div>',
+            'before_title'  => '<h3 class="widget-title mb-3">',
+            'after_title'   => '</h3>',
+        ]
+    );
+    register_sidebar(
+        [
+            'name'          => 'Footer Area',
+            'id'            => 'footer-1',
+            'description'   => 'Footer Widget Area',
+            'before_widget' => '<div class="widget %2$s mb-4">',
+            'after_widget'  => '</div>',
+            'before_title'  => '<h3 class="widget-title mb-3">',
+            'after_title'   => '</h3>',
+        ]
+    );
+}
+add_action('widgets_init', 'wp_adv_widget_areas');
