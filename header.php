@@ -15,6 +15,9 @@
 
 <body>
 
+    <!-- Skip link for keyboard users -->
+    <a class="skip-link" href="#content">Skip to content</a>
+
     <header class="header text-center">
 	    <a class="site-title pt-lg-4 mb-0" href="index.html">
             <?php
@@ -37,6 +40,11 @@
                     }
                 ?>
 				<img class="mb-3 mx-auto logo" src="<?php echo $logo[0] ?>" alt="logo" >
+
+                <!-- Header search form (Bootstrap-styled) -->
+                <div class="header-search w-100 mb-3 px-2">
+                    <?php get_search_form(); ?>
+                </div>
 
 				<?php
                     wp_nav_menu(

@@ -161,3 +161,20 @@ function wp_adv_widget_areas()
     );
 }
 add_action('widgets_init', 'wp_adv_widget_areas');
+
+/**
+ * Fallback menu used when no menu is assigned to the 'primary' location.
+ * Outputs a basic list that resembles the original static nav so site remains usable.
+ */
+function wp_adv_fallback_menu()
+{
+    // Build a basic fallback list using home_url for links
+    $home = esc_url(home_url('/'));
+    echo '<ul class="navbar-nav flex-column text-sm-center text-md-left">';
+    echo '<li class="nav-item active"><a class="nav-link" href="' . $home . '"><i class="fas fa-home fa-fw mr-2"></i>' . esc_html__('Home', 'wp-adv') . '</a></li>';
+    echo '<li class="nav-item"><a class="nav-link" href="#"><i class="fas fa-file-alt fa-fw mr-2"></i>' . esc_html__('Blog Post', 'wp-adv') . '</a></li>';
+    echo '<li class="nav-item"><a class="nav-link" href="#"><i class="fas fa-file-image fa-fw mr-2"></i>' . esc_html__('Page', 'wp-adv') . '</a></li>';
+    echo '<li class="nav-item"><a class="nav-link" href="#"><i class="fas fa-archive fa-fw mr-2"></i>' . esc_html__('Archive', 'wp-adv') . '</a></li>';
+    echo '<li class="nav-item"><a class="nav-link btn btn-primary" href="#"><i class="fas fa-envelope fa-fw mr-2"></i>' . esc_html__('Contact', 'wp-adv') . '</a></li>';
+    echo '</ul>';
+}
